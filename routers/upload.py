@@ -6,7 +6,7 @@ import uuid
 import shutil
 from fastapi import APIRouter
 
-router = APIRouter(prefix="/api/file",tags=["file"])
+router = APIRouter(prefix="/api/handle",tags=["file"])
 
 
 BASE_DIR = Path(__file__).parent.parent
